@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&family=JetBrains+Mono:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary-accent: #B59410;
+    --font-accent: 'Playfair Display', serif;
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom visual utilities for rich, smooth transitions */
+.font-accent-styled {
+  font-family: var(--font-accent);
+}
+
+/* Base custom styling for prose paragraphs inside travel entries */
+#journal-post-body p {
+  padding-bottom: 1.25rem;
+  font-size: 0.925rem;
+  line-height: 1.75;
+  color: #d4d4d8;
+}
+
+#journal-post-body p strong {
+  color: #ffffff;
+  font-weight: 600;
+}
